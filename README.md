@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Subhojit Ghosh - Personal Portfolio
 
-## Getting Started
+Welcome to my personal portfolio repository! This website showcases my journey as a Computer Science student at the University of Warwick, highlighting my projects, skills, achievements, and experiences.
 
-First, run the development server:
+## 🚀 Live Demo
+*(Insert your Vercel deployment link here once deployed)*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 💡 Features
+
+- **Futuristic Glassmorphism UI**: A sleek, modern design with translucent glass panels, glowing borders, and an interactive grid background.
+- **Light & Dark Mode**: Fully supported theme toggling that automatically saves your preference.
+- **Interactive Animations**: Powered by `framer-motion`, featuring spring-based hover effects, staggered scroll animations, and a dynamic floating profile picture.
+- **Fully Responsive**: Optimized layout that looks perfect on mobile, tablets, and desktop screens.
+- **Modern Tech Stack**: Built with the latest Next.js App Router, React 18, and Tailwind CSS v4.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+## 📂 Project Structure
+
+```
+├── public/                 # Static assets (CV, profile image, SVG icons)
+├── src/
+│   ├── app/                # Next.js App Router layout, page, and global styles
+│   └── components/         # Reusable UI components
+│       ├── About.tsx       # Skills and introduction
+│       ├── Achievements.tsx# Awards and club involvement
+│       ├── Contact.tsx     # Interactive contact form
+│       ├── Hero.tsx        # Landing section with profile and CV download
+│       ├── Journey.tsx     # Combined Education and Experience timeline
+│       ├── Navbar.tsx      # Navigation and theme toggle
+│       └── Projects.tsx    # Highlighted projects grid
+├── next.config.ts          # Next.js configuration
+├── tailwind.config.ts      # Tailwind configuration
+└── package.json            # Project dependencies and scripts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 💻 Running Locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To run this project on your local machine, follow these steps:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/subhojitghosh712/Portfolio.git
+   cd Portfolio
+   ```
 
-## Learn More
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. **View the application:**
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📬 Contact
 
-## Deploy on Vercel
+- **Email**: [Subhojit.Ghosh@warwick.ac.uk](mailto:Subhojit.Ghosh@warwick.ac.uk)
+- **LinkedIn**: [linkedin.com/in/ghoshsubhojit](https://linkedin.com/in/ghoshsubhojit)
+- **GitHub**: [github.com/subhojitghosh712](https://github.com/subhojitghosh712)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Designed and developed by Subhojit Ghosh.*
