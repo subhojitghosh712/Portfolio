@@ -9,7 +9,7 @@ export default function Journey() {
       institution: "University of Warwick",
       location: "Coventry, UK",
       degree: "Bachelor of Science (with Honours) in Computer Science",
-      grade: "Expected First",
+      grade: "1st Year -  71.1 %  (First Class)",
       period: "Sep 2025 - Jul 2028",
     },
     {
